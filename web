@@ -1,0 +1,31 @@
+{
+  "store_name": "Dream Decor",
+  "tagline": "Premium Building Materials, Home Improvement & Interior Finish Showroom",
+  "address": "Memco More, near Rita Verma Petrol Pump, 8 Lane Road, Dhanbad, Jharkhand, India",
+  "phone": "8540001984",
+  "whatsapp": "8540001984",
+  "business_type": "Retail building-materials, home-improvement and interior-finish products",
+  "categories": [
+    {
+      "id": "paints",
+…    "sunday": "9:00 AM – 2:00 PM (Open for enquiries)"
+  }
+}
+{
+  "project_name": "Dream Decor - Premium Retail Showroom Website",
+  "app_type": "hybrid_fullstack",
+  "archetype": "ORGANIC & EARTHY (Trust, Growth, Calm) with LUXURY FINISH",
+  "typography": {
+    "heading": "Playfair Display, serif",
+    "body": "Plus Jakarta Sans, sans-serif",
+    "mono": "JetBrains Mono, monospace"
+  },
+  "colors": {
+…  "instructions_to_main_agent": [
+    "Ensure all interactive elements have data-testid attributes.",
+    "Implement fully responsive navbar with direct links and mobile drawer.",
+    "Include WhatsApp direct order button with phone 8540001984.",
+    "Build a protected Admin dashboard for product CRUD and customer enquiry management.",
+    "Provide advanced search, category filtering, and sorting for products.",
+    "Include interactive paint studio color shade picker and gallery lightbox."
+  ]
